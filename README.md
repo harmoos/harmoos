@@ -16,7 +16,12 @@ I'm a highly motivated software engineering student at École 42, specializing i
 
 I have successfully implemented fundamental system tools and advanced graphical engines, demonstrating comprehensive mastery of system-level concepts and modern application development.
 
-[Webserv](harmoos/webserv)
+* [Webserv](https://github.com/harmoos/webserv)  
+* [C++](https://github.com/harmoos/cpp)  
+* [Cub3D](https://github.com/harmoos/cub3D)  
+* [Minishell](https://github.com/harmoos/minishell)  
+* [push_swap](https://github.com/harmoos/push_swap)  
+* [so_long](https://github.com/harmoos/so_long)
 
 # 🛡️ Cybersecurity Focus & Hands-On Learning
 
