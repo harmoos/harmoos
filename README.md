@@ -1,0 +1,37 @@
+# Hi there! I'm Harmoos 👋
+
+# 🎓 42 Student & Full-Stack Developer | Focusing on Modern Web & Microservices
+
+I'm a highly motivated software engineering student at École 42, specializing in building robust, performant systems from the hardware level up to modern web applications. I thrive on mastering complex technical challenges and leveraging new technologies to solve problems.
+
+# 🛠️ My Technical Stack
+
+* Core Languages: C (Expert), C++ (OOP/STL), TypeScript (Current Focus), JavaScript, Python
+* Web & Backend: Node.js, Fastify (Current Focus), Docker, Microservices, Nginx, REST APIs
+* Networking: Sockets (TCP/IP), HTTP/1.1 Protocol Implementation
+* System Programming: Unix System Calls, Process Management (fork, pipe), Asynchronous I/O (select, poll)
+* Tools & Versioning: Git, Makefile, Linux Environment
+
+# 💻 Flagship Projects
+
+I have successfully implemented fundamental system tools and advanced graphical engines, demonstrating comprehensive mastery of system-level concepts and modern application development.
+
+# 🛡️ Cybersecurity Focus & Hands-On Learning
+
+My commitment extends beyond development to understanding system security and resilience. I actively apply my knowledge to real-world scenarios through offensive security practice.
+
+    Platform Engagement: Actively use Hack The Box (HTB) and other Capture The Flag (CTF) environments to gain practical experience in vulnerability assessment and exploitation.
+
+    Skill Set: Focused on the penetration testing lifecycle, including reconnaissance (Nmap), web application exploitation (SQLi, XSS), and privilege escalation techniques.
+
+    Mindset: Applying a security-first approach to development projects, ensuring robust input validation and defensive coding practices.
+
+
+# 🌟 Current Focus: Transcendence (Node.js/Fastify/Microservices)
+
+    Goal: Building a full-scale real-time multiplayer online game platform (Pong) using a modern, scalable architecture.
+
+    Technologies: TypeScript, Node.js, Fastify, PostgreSQL, Docker, Microservices, and Tailwind CSS.
+
+    Focus: Scalability, real-time communication (WebSockets), secure authentication (OAuth2), and containerization.
+
