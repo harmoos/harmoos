@@ -7,17 +7,20 @@ I'm a highly motivated software engineering student at École 42, specializing i
 # 🛠️ My Technical Stack
 
 * Core Languages: C (Expert), C++ (OOP/STL), TypeScript (Current Focus), JavaScript, Python
-* Web & Backend: Node.js, Fastify (Current Focus), Docker, Microservices, Nginx, REST APIs
+* Web & Backend: Node.js, Fastify (Current Focus), Docker, Containerization, Docker Compose, Microservices, Nginx, REST APIs
 * Networking: Sockets (TCP/IP), HTTP/1.1 Protocol Implementation
-* System Programming: Unix System Calls, Process Management (fork, pipe), Asynchronous I/O (select, poll)
+* Database Management: MariaDB, PostgreSQL, SQLite (Current Focus), SQL/Relational Database Design
+* System Programming: Unix System Calls, Process Management (fork, pipe), Asynchronous I/O (select, poll), Multithreading (pthreads), Mutex Synchronization, Deadlock Prevention
 * Tools & Versioning: Git, Makefile, Linux Environment
 
 # 💻 Flagship Projects
 
 I have successfully implemented fundamental system tools and advanced graphical engines, demonstrating comprehensive mastery of system-level concepts and modern application development.
 
-* [Webserv](https://github.com/harmoos/webserv)  
-* [C++](https://github.com/harmoos/cpp)  
+* [Webserv](https://github.com/harmoos/webserv)
+* [Inception](https://github.com/harmoos/inception)
+* [C++](https://github.com/harmoos/cpp)
+* [Philoshophers](https://github.com/harmoos/philo)
 * [Cub3D](https://github.com/harmoos/cub3D)  
 * [Minishell](https://github.com/harmoos/minishell)  
 * [push_swap](https://github.com/harmoos/push_swap)  
