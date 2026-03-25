@@ -30,6 +30,8 @@ I have successfully implemented fundamental system tools and advanced graphical 
 
 My commitment extends beyond development to understanding system security and resilience. I actively apply my knowledge to real-world scenarios through offensive security practice.
 
+My History Stealer and Forensic Tool script in python: * [script](https://github.com/harmoos/historyScript)
+
     Platform Engagement: Actively use Hack The Box (HTB) and other Capture The Flag (CTF) environments to gain practical experience in vulnerability assessment and exploitation.
 
     Skill Set: Focused on the penetration testing lifecycle, including reconnaissance (Nmap), web application exploitation (SQLi, XSS), and privilege escalation techniques.
